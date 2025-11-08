@@ -1,4 +1,3 @@
-.env
 
 # Uploads Directory - Contains sensitive user documents
 uploads/
@@ -22,7 +21,6 @@ ehthumbs.db
 Thumbs.db
 
 # IDE files
-.vscode/
 .idea/
 *.swp
 *.swo
@@ -39,3 +37,7 @@ coverage/
 node_modules/
 config/google-credentials.json
 test-upload.txt
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+config.bat
